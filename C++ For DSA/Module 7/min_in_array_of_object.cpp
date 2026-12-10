@@ -24,16 +24,21 @@ int main()
    cin>>a[i].name>>a[i].marks>>a[i].roll;
   }
 
-  int mn=INT_MAX;
+  student mn;
+  mn.marks=INT_MAX ;
+
 
 
 
    for(int i=0;i<n;i++)
   {
-    mn=min(a[i].marks,mn);
+   if(a[i].marks<mn.marks)
+   {
+    mn=a[i];
+   }
   }
 
-  cout<<mn<<endl;
+  cout<<mn.name<<" "<<mn.marks<<" "<<mn.roll <<endl;
 
 
 }

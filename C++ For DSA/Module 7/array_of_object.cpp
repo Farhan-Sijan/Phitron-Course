@@ -19,7 +19,11 @@ int main()
 
   for(int i=0;i<n;i++)
   {
-    cin>>a[i].name>>a[i].marks>>a[i].roll;
+
+      cin.ignore();
+    getline(cin,a[i].name);
+  
+   cin>>a[i].marks>>a[i].roll;
   }
 
    for(int i=0;i<n;i++)
